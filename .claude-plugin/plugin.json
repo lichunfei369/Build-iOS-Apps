@@ -1,0 +1,22 @@
+{
+  "name": "build-ios-apps",
+  "version": "0.1.0",
+  "description": "Build, run, debug, and refine iOS apps (UIKit + SwiftUI) on Simulator. App Intents, SwiftUI patterns, performance profiling (ETTrace), leak hunting (memgraph), and simulator debugging via XcodeBuildMCP + ios-simulator-skill + swift-lsp. Adapted for Claude Code from OpenAI's Codex 'Build iOS Apps' plugin.",
+  "author": {
+    "name": "lichunfei"
+  },
+  "homepage": "https://github.com/",
+  "license": "MIT",
+  "keywords": [
+    "ios",
+    "swift",
+    "swiftui",
+    "uikit",
+    "app-intents",
+    "xcode",
+    "simulator",
+    "performance",
+    "debugging",
+    "cocoapods"
+  ]
+}

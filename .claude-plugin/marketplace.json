@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "build-ios-apps-local",
+  "description": "Local marketplace hosting the build-ios-apps Claude Code plugin (iOS dev: build/run/debug/profile/leaks, UIKit + SwiftUI).",
+  "owner": {
+    "name": "lichunfei"
+  },
+  "plugins": [
+    {
+      "name": "build-ios-apps",
+      "source": "./",
+      "description": "Build, run, debug, and refine iOS apps (UIKit + SwiftUI) on Simulator. App Intents, SwiftUI patterns, ETTrace profiling, memgraph leaks, recording+frame-extraction, and simulator debugging. Adapted for Claude Code from OpenAI's Codex 'Build iOS Apps'.",
+      "license": "MIT",
+      "keywords": [
+        "ios",
+        "swift",
+        "swiftui",
+        "uikit",
+        "xcode",
+        "simulator",
+        "debugging",
+        "performance"
+      ]
+    }
+  ]
+}
